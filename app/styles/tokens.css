@@ -1,0 +1,111 @@
+/* 拾页主题：墨玉 · 香槟金 / 月光银 · 深靛蓝 / 象牙白 · 赭石 */
+
+:root,
+[data-theme="jade"] {
+  --jade-900: #0E3B33;
+  --jade-700: #14564A;
+  --jade-500: #1E7A68;
+  --jade-100: #DCEAE5;
+
+  --gold-600: #A98A54;
+  --gold-500: #C4A66C;
+  --gold-300: #E4D3A9;
+  --gold-100: #F5EEDC;
+
+  --paper: #FAF9F6;
+  --surface: #FFFFFF;
+  --subtle: #F1EEE7;
+  --sand: #DCD6C9;
+  --ink: #2B302E;
+  --muted: #4C554F;
+  --faint: #5C665F;
+
+  --success: #2E7D62;
+  --warning: #8A5A1E;
+  --danger: #9A3A2E;
+  --player-bg: #16221E;
+}
+
+[data-theme="moonlight"] {
+  --jade-900: #17263F;
+  --jade-700: #25446F;
+  --jade-500: #3E6BA8;
+  --jade-100: #E1EAF6;
+
+  --gold-600: #6E7F96;
+  --gold-500: #93A5BC;
+  --gold-300: #C6D2E1;
+  --gold-100: #EDF2F8;
+
+  --paper: #F7F9FC;
+  --surface: #FFFFFF;
+  --subtle: #EFF3F8;
+  --sand: #D7DFEA;
+  --ink: #1E2733;
+  --muted: #455163;
+  --faint: #56637A;
+
+  --success: #2D7A6B;
+  --warning: #5E4580;
+  --danger: #963B3B;
+  --player-bg: #16202F;
+}
+
+[data-theme="ivory"] {
+  --jade-900: #5A3320;
+  --jade-700: #8C4F2E;
+  --jade-500: #B9703F;
+  --jade-100: #F0DFD2;
+
+  --gold-600: #9A6F32;
+  --gold-500: #C29450;
+  --gold-300: #E2C99C;
+  --gold-100: #F8EFDC;
+
+  --paper: #FBF8F2;
+  --surface: #FFFFFF;
+  --subtle: #F5EFE4;
+  --sand: #E3D9C8;
+  --ink: #35291F;
+  --muted: #5A4D40;
+  --faint: #6C5E4F;
+
+  --success: #5B7A45;
+  --warning: #8A571A;
+  --danger: #943C2D;
+  --player-bg: #3A2C20;
+}
+
+:root {
+  --paper-0: var(--surface);
+  --paper-50: var(--paper);
+  --paper-100: var(--subtle);
+  --paper-200: var(--sand);
+  --ink-500: var(--muted);
+  --ink-800: var(--ink);
+  --ink-900: var(--ink);
+
+  --bg-page: var(--paper);
+  --bg-surface: var(--surface);
+  --bg-subtle: var(--subtle);
+  --bg-inverse: var(--jade-900);
+  --border: var(--sand);
+  --border-strong: var(--jade-700);
+  --text-primary: var(--ink);
+  --text-secondary: var(--muted);
+  --text-faint: var(--faint);
+  --text-inverse: var(--paper);
+  --text-brand: var(--jade-700);
+  --accent: var(--gold-500);
+  --accent-text: var(--gold-600);
+  --accent-soft: var(--gold-100);
+  --focus-ring: color-mix(in srgb, var(--jade-500) 35%, transparent);
+  --shadow-soft: 0 1px 2px color-mix(in srgb, var(--jade-900) 4%, transparent), 0 8px 24px color-mix(in srgb, var(--jade-900) 6%, transparent);
+
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-pill: 999px;
+}
+
+/* 金色只用于主按钮描边、徽标与关键强调，面积占比不超过 10%。 */
